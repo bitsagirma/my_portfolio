@@ -4,56 +4,171 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>My Personal Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
+    <!-- Navigation -->
     <header>
-        <h1>My Portfolio</h1>
+        <nav class="navbar">
+            <h2 class="logo">My<span>Portfolio.</span></h2>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
         </nav>
     </header>
 
-    <section id="home">
-        <h2>Hello, I'm an IT Student</h2>
-        <p>Welcome to my personal portfolio website.</p>
-        <button>View My Work</button>
+    <!-- Home -->
+    <section class="home" id="home">
+
+        <div class="home-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hello, I'm <span>Bitsat</span></h1>
+
+            <h2>Information Technology Student</h2>
+
+            <p>
+                I am passionate about technology, web development,
+                programming and cybersecurity.
+                I enjoy learning new skills and building useful projects.
+            </p>
+
+            <a href="#projects" class="btn">Explore My Work</a>
+        </div>
+
+        <div class="profile-circle">
+            <div class="profile-text">IT STUDENT</div>
+        </div>
+
     </section>
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>I am an Information Technology student
-            interested in web development and cybersecurity.</p>
+    <!-- About -->
+    <section class="about section" id="about">
+
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <p>
+            I am an Information Technology student at Ambo University,
+            Woliso Campus.
+
+            I am interested in web development, software development
+            and cybersecurity.
+
+            My goal is to become a skilled IT professional and
+            create technology solutions that solve real problems.
+        </p>
+
     </section>
 
-    <section id="skills">
-        <h2>My Skills</h2>
-        <p>HTML | CSS | JavaScript | Java | Python</p>
+    <!-- Skills -->
+    <section class="skills section" id="skills">
+
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Building website structures.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Designing beautiful websites.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Creating interactive websites.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Java</h3>
+                <p>Learning software development.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Python</h3>
+                <p>Learning programming.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Cybersecurity</h3>
+                <p>Exploring digital security.</p>
+            </div>
+
+        </div>
+
     </section>
 
-    <section id="projects">
-        <h2>My Projects</h2>
-        <p>Ekub Registration System</p>
+    <!-- Projects -->
+    <section class="projects section" id="projects">
+
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <h3>Ekub Registration System</h3>
+                <p>
+                    A Java desktop application for member registration
+                    and random winner selection.
+                </p>
+                <span>Java | OOP</span>
+            </div>
+
+            <div class="project-card">
+                <h3>Personal Portfolio</h3>
+                <p>
+                    My personal website to present my skills,
+                    education and projects.
+                </p>
+                <span>HTML | CSS | JavaScript</span>
+            </div>
+            <div class="project-card">
+                <h3>Future Projects</h3>
+                <p>
+                    I am working to improve my programming
+                    and technology skills.
+                </p>
+                <span>Learning | Building</span>
+            </div>
+
+        </div>
+
     </section>
 
-    <section id="contact">
-        <h2>Contact Me</h2>
-        <p>Email: your-email@example.com</p>
+    <!-- Contact -->
+    <section class="contact section" id="contact">
+
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <p>Thank you for visiting my portfolio!</p>
+
+        <a href="mailto:your-email@example.com" class="btn">
+            Send Me an Email
+        </a>
+
     </section>
 
+    <!-- Footer -->
     <footer>
-        <p>© 2026 My Portfolio</p>
+        <p>© 2026 Bitsat | My Personal Portfolio</p>
+        <p>Designed with HTML, CSS and JavaScript.</p>
     </footer>
-
-    <script src="script.js"></script>
 
 </body>
 
